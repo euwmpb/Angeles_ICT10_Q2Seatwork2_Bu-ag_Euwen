@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+<title>Student Grade Calculator</title>
+
+<style>
+body{margin:0;padding:20px;background:#bcd3ff;font-family:Arial, sans-serif;}
+.card{width:600px;margin:auto;background:white;padding:25px;border-radius:10px;border:2px solid #5a82d8;}
+h1{text-align:center;color:#0f3c9c;margin-bottom:20px;}
+input{width:100%;padding:9px;border:2px solid #7da5f5;border-radius:6px;margin-bottom:12px;}
+.row{display:flex;gap:15px;}
+.col{flex:1;}
+button{width:100%;padding:12px;background:#1b4fcc;color:white;border:none;border-radius:6px;font-weight:bold;}
+.panel,.gwa{margin-top:15px;display:none;}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>Student Grade Calculator</h1>
+
+<input id="fname" placeholder="First Name">
+<input id="lname" placeholder="Last Name">
+
+<div class="row">
+<div class="col"><input id="science" type="number" placeholder="Science"></div>
+<div class="col"><input id="math" type="number" placeholder="Math"></div>
+</div>
+
+<div class="row">
+<div class="col"><input id="english" type="number" placeholder="English"></div>
+<div class="col"><input id="filipino" type="number" placeholder="Filipino"></div>
+</div>
+
+<div class="row">
+<div class="col"><input id="ict" type="number" placeholder="ICT"></div>
+<div class="col"><input id="pe" type="number" placeholder="PE"></div>
+</div>
+
+<button py-click="calculateGWA">Calculate GWA</button>
+
+<div id="info" class="panel"></div>
+<div id="result" class="gwa"></div>
+</div>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>
